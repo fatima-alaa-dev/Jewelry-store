@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تواصلوا مع مجوهرات علي صلاح عبر الهاتف أو زورونا في شارع الجمعية، مجمع الأنوار.">
+  <title>Jewelry Store | اتصل بنا</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="الصفحة الرئيسية لمجوهرات علي صلاح">
+        <span class="brand-icon" aria-hidden="true">◇</span>
+        <span><strong>مجوهرات علي صلاح</strong><small>JEWELRY STORE</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a class="active" href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-heading">
+      <div class="container">
+        <p class="eyebrow">نحن هنا لمساعدتك</p>
+        <h1>اتصل بنا</h1>
+        <p>يسعدنا استقبال استفساراتكم وزيارتكم لمتجرنا.</p>
+      </div>
+    </section>
+
+    <section class="container contact-layout section-space">
+      <div class="contact-details">
+        <p class="eyebrow">Contact Information</p>
+        <h2>خلّينا نتواصل</h2>
+        <p>للاستفسار عن المتجر أو أوقات الزيارة، يمكنكم التواصل معنا عبر المعلومات التالية.</p>
+        <div class="detail-card">
+          <span class="detail-icon" aria-hidden="true">⌖</span>
+          <div><h3>العنوان</h3><p>شارع الجمعية، مجمع الأنوار</p></div>
+        </div>
+        <div class="detail-card">
+          <span class="detail-icon" aria-hidden="true">☎</span>
+          <div><h3>رقم الهاتف</h3><p><a href="tel:07801944944" dir="ltr">07801944944</a></p></div>
+        </div>
+        <a class="button button-outline" href="https://wa.me/9647801944944" target="_blank" rel="noopener">تواصل عبر واتساب</a>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <h2>أرسل رسالة</h2>
+        <p class="form-note">املأ الحقول التالية، وسيتم فتح واتساب برسالتك بعد التحقق من البيانات.</p>
+        <div class="form-group">
+          <label for="name">الاسم</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <small class="error-message" id="nameError"></small>
+        </div>
+        <div class="form-group">
+          <label for="email">البريد الإلكتروني</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <small class="error-message" id="emailError"></small>
+        </div>
+        <div class="form-group">
+          <label for="subject">الموضوع</label>
+          <input id="subject" name="subject" type="text" required>
+          <small class="error-message" id="subjectError"></small>
+        </div>
+        <div class="form-group">
+          <label for="message">الرسالة</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <small class="error-message" id="messageError"></small>
+        </div>
+        <button class="button button-gold submit-button" type="submit">إرسال عبر واتساب</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="current-year">2026</span> مجوهرات علي صلاح. جميع الحقوق محفوظة.</p>
+      <a href="tel:07801944944" dir="ltr">07801944944</a>
+    </div>
+  </footer>
+</body>
+</html>
